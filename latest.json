@@ -1,11 +1,22 @@
 {
   "schemaVersion": 1,
-  "version": "1.1.0",
-  "versionCode": 2,
-  "fileName": "saat-1.1.0.apk",
-  "size": 1468686,
-  "sha256": "efb6fb765bd65c8ff3eb9a23e68b171d18b993ff9bf568b6eb58c0aec9afacec",
+  "version": "1.2.0",
+  "versionCode": 3,
+  "fileName": "saat-1.2.0.apk",
+  "size": 1492666,
+  "sha256": "19ed81d13053cb0fe3e0b1399aa3b7a5092659fc183d0498e55719921f26a4f9",
   "releases": [
+    {
+      "version": "1.2.0",
+      "versionCode": 3,
+      "title": "Gece masası modu, akrepli saat ve yeni rakamlar",
+      "highlights": [
+        "Gece masası modu: Saat ekranındaki ay simgesine dokun. Siyah zeminde loş turuncu saat görünür ve ekran açık kalır; telefonu şarjda bırakman iyi olur. Parlaklığı parmağını yukarı aşağı kaydırarak ayarlarsın.",
+        "Akrepli saat: Ayarlar'dan açılır. Saat, tam ekran ve gece masası modunda ibreler gösterir.",
+        "Rakamlar daha zarif yeni bir yazı tipiyle görünür.",
+        "Rakamlar değişirken ve sekmeler arasında geçerken görüntü yumuşakça değişir."
+      ]
+    },
     {
       "version": "1.1.0",
       "versionCode": 2,
