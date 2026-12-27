@@ -1,11 +1,22 @@
 {
   "schemaVersion": 1,
-  "version": "1.3.0",
-  "versionCode": 4,
-  "fileName": "saat-1.3.0.apk",
-  "size": 5945695,
-  "sha256": "e3afad4b6eee12969dc0631818d111085f29959ee682d514030ac195f1f242c4",
+  "version": "1.4.0",
+  "versionCode": 5,
+  "fileName": "saat-1.4.0.apk",
+  "size": 5945955,
+  "sha256": "517113eb3067f2e4fc2898500c3c46fb4a292512055c94baeb3ec48c3d5b0b21",
   "releases": [
+    {
+      "version": "1.4.0",
+      "versionCode": 5,
+      "title": "UTC ve saat dilimleri",
+      "highlights": [
+        "UTC, GMT ve UTC−12'den UTC+14'e kadar bütün saat farkları eklendi; UTC+5:30 gibi buçuklular da var.",
+        "CET, EST ve PST gibi bilinen saat dilimleri eklendi. Yaz saatine kendiliğinden geçerler.",
+        "Şehir seçerken üstteki “Saat dilimleri” düğmesine dokun veya aramaya “UTC”, “GMT+3” ya da “CET” yaz.",
+        "Dünya listesinde, Saat çevir'de, ana saatte ve ana ekran saatinde kullanılabilir. Bir yere bağlı olmadıkları için gün doğumu ve gökyüzü rengi görünmez."
+      ]
+    },
     {
       "version": "1.3.0",
       "versionCode": 4,
