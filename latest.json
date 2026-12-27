@@ -1,11 +1,23 @@
 {
   "schemaVersion": 1,
-  "version": "1.4.0",
-  "versionCode": 5,
-  "fileName": "saat-1.4.0.apk",
-  "size": 5945955,
-  "sha256": "517113eb3067f2e4fc2898500c3c46fb4a292512055c94baeb3ec48c3d5b0b21",
+  "version": "1.5.0",
+  "versionCode": 6,
+  "fileName": "saat-1.5.0.apk",
+  "size": 6031047,
+  "sha256": "a3a49b9abec0e6cfde656c4a40d094bde157a89b2ba469b073137aa9b9d115c7",
   "releases": [
+    {
+      "version": "1.5.0",
+      "versionCode": 6,
+      "title": "Alarm",
+      "highlights": [
+        "Sayaç sekmesine alarm eklendi: istediğin kadar alarm kur, ad ver, tekrar edeceği günleri seç.",
+        "Alarm çalınca kilit ekranında büyük Ertele ve Durdur düğmeleri çıkar. Erteleme süresi 5, 10 veya 15 dakikadır.",
+        "Telefonunun alarm sesi çalar ve giderek yükselir. Yükselmeyi ve titreşimi kapatabilirsin.",
+        "Sıradaki alarm Saat ekranında görünür. Alarmlar telefonun kendi saatine göre çalar.",
+        "Telefon yeniden başlarsa alarmlar korunur. Telefon tamamen kapalıysa alarm çalamaz; açılınca kaçırdığın alarm bildirilir."
+      ]
+    },
     {
       "version": "1.4.0",
       "versionCode": 5,
