@@ -1,11 +1,51 @@
 {
   "schemaVersion": 1,
-  "version": "3.3.0",
-  "versionCode": 24,
-  "fileName": "saat-3.3.0.apk",
-  "size": 6216684,
-  "sha256": "47753518d7e6284e9726b224cf2be1fb4af4ca2930efeee2984ec57be66db638",
+  "version": "3.7.0",
+  "versionCode": 28,
+  "fileName": "saat-3.7.0.apk",
+  "size": 6271424,
+  "sha256": "a9182b2e5dbdc41d62418e5470739b37d74334262379e02e80054d7ed0106698",
   "releases": [
+    {
+      "version": "3.7.0",
+      "versionCode": 28,
+      "title": "Paylaşma ve yeni araçlar",
+      "highlights": [
+        "Takvimde ayı resim olarak paylaş: vardiyan, izinlerin ve tatiller görünür.",
+        "Mesai ve izin kayıtlarını Excel'de açılan tablo olarak kaydet veya paylaş.",
+        "Üç yeni ana ekran aracı: zamanlayıcı başlat, güneş ve ay, vardiya ve izin."
+      ]
+    },
+    {
+      "version": "3.6.0",
+      "versionCode": 27,
+      "title": "Zamanlayıcı ve kayıtlar",
+      "highlights": [
+        "Her zamanlayıcının kendi sesi olabilir. Kayıtlı zamanlayıcıya dokununca düzenlersin.",
+        "Kronometre ölçümlerini adıyla sakla, en iyi turunu gör.",
+        "Odak özeti: aralıklı zamanlayıcıyla bu hafta ne kadar çalıştığını gösterir."
+      ]
+    },
+    {
+      "version": "3.5.0",
+      "versionCode": 26,
+      "title": "Mesai defteri",
+      "highlights": [
+        "Takvimde Mesai defteri: “İşe başladım” ve “İşten çıktım” düğmeleri. Unutursan saati elle yazarsın.",
+        "Haftalık ve aylık çalışma süren ile fazla mesain.",
+        "Vardiyada gündüz, gece ve izin günleri ayrı renkte; gece vardiyasının alarm saati farklı olabilir."
+      ]
+    },
+    {
+      "version": "3.4.0",
+      "versionCode": 25,
+      "title": "Güven ve kolaylık",
+      "highlights": [
+        "Alarm kontrolü: alarmı engelleyebilecek telefon ayarlarına bakar, nasıl düzelteceğini söyler.",
+        "Deneme alarmı: tek dokunuşla 1 dakika sonra çalar, ışıkla uyandırmayı da denersin.",
+        "Geri al: yanlışlıkla sildiğin alarm, zamanlayıcı, özel gün veya kayıt geri gelir."
+      ]
+    },
     {
       "version": "3.3.0",
       "versionCode": 24,
