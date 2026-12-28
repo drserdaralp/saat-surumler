@@ -1,11 +1,22 @@
 {
   "schemaVersion": 1,
-  "version": "1.5.0",
-  "versionCode": 6,
-  "fileName": "saat-1.5.0.apk",
-  "size": 6031047,
-  "sha256": "a3a49b9abec0e6cfde656c4a40d094bde157a89b2ba469b073137aa9b9d115c7",
+  "version": "1.6.0",
+  "versionCode": 7,
+  "fileName": "saat-1.6.0.apk",
+  "size": 6031171,
+  "sha256": "e88cc451f74775cc5cf0ecb1b2eeaae18004fb0c030e99f78611b74e05ed5df5",
   "releases": [
+    {
+      "version": "1.6.0",
+      "versionCode": 7,
+      "title": "Kronometre ve adlı zamanlayıcılar",
+      "highlights": [
+        "Sayaç sekmesine kronometre eklendi: tur kaydeder, en hızlı ve en yavaş turu gösterir. Uygulamayı kapatsan da saymaya devam eder.",
+        "Aynı anda birden fazla zamanlayıcı çalıştırabilirsin.",
+        "Zamanlayıcıya “Çay” veya “Fırın” gibi ad ver. Adlı zamanlayıcılar kayıtlı kalır ve tek dokunuşla yeniden başlar.",
+        "Süre dolunca alarm gibi çalar: adı ve büyük Durdur düğmesi kilit ekranında çıkar."
+      ]
+    },
     {
       "version": "1.5.0",
       "versionCode": 6,
