@@ -1,11 +1,52 @@
 {
   "schemaVersion": 1,
-  "version": "2.9.0",
-  "versionCode": 20,
-  "fileName": "saat-2.9.0.apk",
-  "size": 6183356,
-  "sha256": "6166cf58049d01c2f78267c58b06620e366e70c2567572f35ace3b64f7aa7197",
+  "version": "3.3.0",
+  "versionCode": 24,
+  "fileName": "saat-3.3.0.apk",
+  "size": 6216684,
+  "sha256": "47753518d7e6284e9726b224cf2be1fb4af4ca2930efeee2984ec57be66db638",
   "releases": [
+    {
+      "version": "3.3.0",
+      "versionCode": 24,
+      "title": "Güneş ayrıntıları ve sesli saat",
+      "highlights": [
+        "Saat ekranında havanın ne zaman aydınlanıp karardığı ve fotoğraf için en güzel ışığın saatleri.",
+        "Yıl boyunca gün uzunluğu grafiği, en uzun ve en kısa günle birlikte.",
+        "Sesli saat: büyük saate dokununca veya saat başı saati söyler. Ayarlar, Sesli saat bölümünden açılır; telefonunda Türkçe ses yüklü olmalı."
+      ]
+    },
+    {
+      "version": "3.2.0",
+      "versionCode": 23,
+      "title": "İş ve izin takibi",
+      "highlights": [
+        "Vardiya alarmın varsa çalışma ve izin günlerin takvimde renkli görünür.",
+        "Takvimde İzin defteri: hakkını yaz, izinlerini işaretle, kalanı uygulama hesaplasın.",
+        "Özel günlere not ekleyebilir, birden fazla hatırlatma seçebilirsin."
+      ]
+    },
+    {
+      "version": "3.1.0",
+      "versionCode": 22,
+      "title": "Daha iyi alarm",
+      "highlights": [
+        "Tatil modu: tekrarlayan alarmlar seçtiğin güne kadar çalmaz, sonra kendiliğinden döner.",
+        "Her alarmın kendi ses düzeyi olabilir.",
+        "Işıkla uyandırma: alarmdan 5, 10 veya 15 dakika önce ekran yavaşça aydınlanır.",
+        "Alarm geçmişi: ne zaman çaldı, kaç kez ertelendi, ne zaman susturuldu."
+      ]
+    },
+    {
+      "version": "3.0.0",
+      "versionCode": 21,
+      "title": "Kendine göre düzen",
+      "highlights": [
+        "Ayarlar, Düzen: saat ekranının bölümlerini gizle veya sırala.",
+        "Uygulamanın hangi sekmeyle açılacağını seç.",
+        "Ana ekran araçlarının rengini ve saydamlığını seç."
+      ]
+    },
     {
       "version": "2.9.0",
       "versionCode": 20,
