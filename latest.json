@@ -1,11 +1,53 @@
 {
   "schemaVersion": 1,
-  "version": "2.5.0",
-  "versionCode": 16,
-  "fileName": "saat-2.5.0.apk",
-  "size": 6111459,
-  "sha256": "a6e2eece4ff836f098502b30a10281bd3ecb3ad92b44e27a842720fd1dc06f0b",
+  "version": "2.9.0",
+  "versionCode": 20,
+  "fileName": "saat-2.9.0.apk",
+  "size": 6183356,
+  "sha256": "6166cf58049d01c2f78267c58b06620e366e70c2567572f35ace3b64f7aa7197",
   "releases": [
+    {
+      "version": "2.9.0",
+      "versionCode": 20,
+      "title": "Kolay kullanım",
+      "highlights": [
+        "Ekranı yukarıdan çekince Zamanlayıcı ve Kronometre düğmeleri: hızlı ayarları düzenleyip bir kez eklemen gerekir.",
+        "Çalışan zamanlayıcıyı bildirimden duraklat, sürdür, durdur veya 1 dakika uzat.",
+        "Otomatik yedek: Yedekleme ekranında klasör seç, haftada bir kendiliğinden yazılır."
+      ]
+    },
+    {
+      "version": "2.8.0",
+      "versionCode": 19,
+      "title": "Gökyüzü",
+      "highlights": [
+        "Saat ekranında ayın bugünkü hâli, sıradaki dolunay ve yeni ay.",
+        "Günün düne göre ne kadar uzadığı veya kısaldığı.",
+        "Dünya sekmesinde Harita: şu an nerede gündüz, nerede gece."
+      ]
+    },
+    {
+      "version": "2.7.0",
+      "versionCode": 18,
+      "title": "Güçlü takvim",
+      "highlights": [
+        "Yıl görünümü: 12 ay tek ekranda. Aya dokununca o ay açılır.",
+        "Güne dokununca o günün tatili ve özel günleri açılır, oradan yeni özel gün ekleyebilirsin.",
+        "Ana ekrana Takvim aracı eklendi.",
+        "İstersen telefonundaki takvimin randevuları da görünür. Yalnız bunu açarsan takvim izni sorulur."
+      ]
+    },
+    {
+      "version": "2.6.0",
+      "versionCode": 17,
+      "title": "Uyanma ve uyku",
+      "highlights": [
+        "Uyanma görevi: seçtiğin alarm, toplama sorusunu çözünce veya telefonu sallayınca susar.",
+        "Erteleme sınırı: alarmın en fazla kaç kez erteleneceğini seçersin.",
+        "Uyku hatırlatması: seçtiğin uyku süresine göre yatma vaktinde bildirim gelir.",
+        "Vardiya düzeni: örneğin 2 gün çalışma, 2 gün izin."
+      ]
+    },
     {
       "version": "2.5.0",
       "versionCode": 16,
