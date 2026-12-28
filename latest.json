@@ -1,11 +1,23 @@
 {
   "schemaVersion": 1,
-  "version": "1.6.0",
-  "versionCode": 7,
-  "fileName": "saat-1.6.0.apk",
-  "size": 6031171,
-  "sha256": "e88cc451f74775cc5cf0ecb1b2eeaae18004fb0c030e99f78611b74e05ed5df5",
+  "version": "1.7.0",
+  "versionCode": 8,
+  "fileName": "saat-1.7.0.apk",
+  "size": 6047799,
+  "sha256": "b4cc8a61171613fd0106e72c8441f15a56665ad37311a360e261fe6fce92b3e2",
   "releases": [
+    {
+      "version": "1.7.0",
+      "versionCode": 8,
+      "title": "Tatiller, izin önerileri ve sıralama",
+      "highlights": [
+        "Takvim iş günlerini, hafta sonlarını, resmî tatilleri ve yarım günleri farklı renklerle ve yazıyla gösterir.",
+        "İzin önerileri: hangi günlerde izin alırsan tatili kaç güne çıkarabileceğini söyler.",
+        "Dinî bayram tarihleri 2031 yılına kadar hazır ve internetsiz çalışır.",
+        "Şehirleri, alarmları, zamanlayıcıları ve geri sayımları istediğin sıraya diz: listenin altındaki Sırala düğmesine dokun, oklarla yukarı veya aşağı taşı.",
+        "Sırayı değiştirmezsen alarmlar saate, geri sayımlar tarihe göre dizilmeye devam eder."
+      ]
+    },
     {
       "version": "1.6.0",
       "versionCode": 7,
