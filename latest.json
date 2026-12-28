@@ -1,11 +1,22 @@
 {
   "schemaVersion": 1,
-  "version": "1.8.0",
-  "versionCode": 9,
-  "fileName": "saat-1.8.0.apk",
-  "size": 6064367,
-  "sha256": "fd1b0bb21b6a0ac8d98ca04eb6573761f3742f0a4a65800591f5e2c08e900647",
+  "version": "1.9.0",
+  "versionCode": 10,
+  "fileName": "saat-1.9.0.apk",
+  "size": 6070227,
+  "sha256": "dd1e0d7845494d3103903387dc07ceff72e860276a218fee83950021f52da496",
   "releases": [
+    {
+      "version": "1.9.0",
+      "versionCode": 10,
+      "title": "Yeni ana ekran araçları",
+      "highlights": [
+        "Sonraki alarm aracı: sıradaki alarmın saatini, gününü ve adını ana ekranda gösterir. Dokununca Alarm bölümü açılır.",
+        "Dünya saatleri aracı: Dünya sekmesindeki şehirlerin saatlerini senin sıranla gösterir. Aracı uzatırsan daha çok şehir sığar.",
+        "Eklemek için ana ekranda boş bir yere uzun bas, Araçlar'ı aç ve Saat'i bul.",
+        "Düzeltme: Saat aracına dokununca bazen Alarm bölümü açılabiliyordu."
+      ]
+    },
     {
       "version": "1.8.0",
       "versionCode": 9,
