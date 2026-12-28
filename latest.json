@@ -1,11 +1,22 @@
 {
   "schemaVersion": 1,
-  "version": "1.9.0",
-  "versionCode": 10,
-  "fileName": "saat-1.9.0.apk",
-  "size": 6070227,
-  "sha256": "dd1e0d7845494d3103903387dc07ceff72e860276a218fee83950021f52da496",
+  "version": "2.0.0",
+  "versionCode": 11,
+  "fileName": "saat-2.0.0.apk",
+  "size": 6089275,
+  "sha256": "daed76fc007be0ec68fbd26b2eafedd41583cbe295e7d8ad750149fec66e7508",
   "releases": [
+    {
+      "version": "2.0.0",
+      "versionCode": 11,
+      "title": "Tasarımını kendin seç",
+      "highlights": [
+        "Ayarlar'da yeni Tasarım bölümü: beş renk takımından birini önizlemeyle seç. Telefonumun renkleri, duvar kâğıdına uyar (Android 12 ve üstü).",
+        "İki yeni saat yüzü: kalın rakamlar ve sade kadran. Akrepli saat de artık burada.",
+        "Tema ve gökyüzü arka planı Tasarım bölümüne taşındı. Eski seçimlerin olduğu gibi kaldı.",
+        "Erişilebilirlik: ekran okuyucu başlıklar arasında gezebilir ve sonuçları kendiliğinden okur."
+      ]
+    },
     {
       "version": "1.9.0",
       "versionCode": 10,
