@@ -1,11 +1,50 @@
 {
   "schemaVersion": 1,
-  "version": "2.1.0",
-  "versionCode": 12,
-  "fileName": "saat-2.1.0.apk",
-  "size": 6089431,
-  "sha256": "8b00cb0e0fcb71ce48b646013f7560b03a1fab8184762f832e04b893a8f7aa61",
+  "version": "2.5.0",
+  "versionCode": 16,
+  "fileName": "saat-2.5.0.apk",
+  "size": 6111459,
+  "sha256": "a6e2eece4ff836f098502b30a10281bd3ecb3ad92b44e27a842720fd1dc06f0b",
   "releases": [
+    {
+      "version": "2.5.0",
+      "versionCode": 16,
+      "title": "Aralıklı zamanlayıcı",
+      "highlights": [
+        "Aralıklı zamanlayıcı: çalışma ve mola sırayla döner, örneğin 25 dakika iş ve 5 dakika mola. Değişince kısa ses duyulur, en sonda alarm çalar.",
+        "Kronometre turlarını metin olarak paylaşabilirsin."
+      ]
+    },
+    {
+      "version": "2.4.0",
+      "versionCode": 15,
+      "title": "Hızlı erişim",
+      "highlights": [
+        "Geri sayım aracı: listendeki ilk geri sayıma kaç gün kaldığını ana ekranda gösterir. Sırayı Geri sayım bölümünden değiştirebilirsin.",
+        "Uygulama simgesine uzun basınca Yeni alarm, Zamanlayıcı ve Kronometre çıkar.",
+        "Çalışan zamanlayıcının kalan süresi bildirimde ve kilit ekranında görünür."
+      ]
+    },
+    {
+      "version": "2.3.0",
+      "versionCode": 14,
+      "title": "Ortak saat",
+      "highlights": [
+        "Dünya sekmesinde Ortak saat: seçtiğin şehirlerde herkesin mesaide veya uyanık olduğu saatleri gösterir.",
+        "Saatleri paylaş: şehirlerin saatlerini mesaj olarak gönderebilirsin."
+      ]
+    },
+    {
+      "version": "2.2.0",
+      "versionCode": 13,
+      "title": "Takvimde kendi günlerin",
+      "highlights": [
+        "Doğum günü, yıl dönümü ve izin günlerini ekle; takvimde mor noktayla görünür.",
+        "İstersen o gün veya bir gün önce saat 09:00 civarında hatırlatma gelir.",
+        "Tarih hesapla: iki tarih arasındaki gün ve iş günü sayısı, bir tarihten belli gün sonrası veya öncesi.",
+        "Özel günler ve aralıklı zamanlayıcılar yedeğe de girer."
+      ]
+    },
     {
       "version": "2.1.0",
       "versionCode": 12,
