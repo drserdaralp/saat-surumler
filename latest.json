@@ -1,11 +1,22 @@
 {
   "schemaVersion": 1,
-  "version": "2.0.0",
-  "versionCode": 11,
-  "fileName": "saat-2.0.0.apk",
-  "size": 6089275,
-  "sha256": "daed76fc007be0ec68fbd26b2eafedd41583cbe295e7d8ad750149fec66e7508",
+  "version": "2.1.0",
+  "versionCode": 12,
+  "fileName": "saat-2.1.0.apk",
+  "size": 6089431,
+  "sha256": "8b00cb0e0fcb71ce48b646013f7560b03a1fab8184762f832e04b893a8f7aa61",
   "releases": [
+    {
+      "version": "2.1.0",
+      "versionCode": 12,
+      "title": "Daha akıllı alarm",
+      "highlights": [
+        "Her alarma kendi sesini seçebilirsin. Ses açılamazsa telefonun alarm sesi çalar.",
+        "Tekrarlayan alarm, istersen resmî tatillerde kendiliğinden atlanır. Yarım günlerde çalar.",
+        "Bir kez atla: alarmı kapatmadan yalnız sıradaki çalmayı geçersin.",
+        "Düzeltme: açık temada, gece Saat ekranından açılan şehir listesinin yazıları okunmuyordu."
+      ]
+    },
     {
       "version": "2.0.0",
       "versionCode": 11,
