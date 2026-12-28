@@ -1,11 +1,20 @@
 {
   "schemaVersion": 1,
-  "version": "3.7.0",
-  "versionCode": 28,
-  "fileName": "saat-3.7.0.apk",
-  "size": 6271424,
-  "sha256": "a9182b2e5dbdc41d62418e5470739b37d74334262379e02e80054d7ed0106698",
+  "version": "3.8.0",
+  "versionCode": 29,
+  "fileName": "saat-3.8.0.apk",
+  "size": 6271500,
+  "sha256": "469f3d67044893c9c1cd477928f3d228b9198f05570496812dfd46c0062538cb",
   "releases": [
+    {
+      "version": "3.8.0",
+      "versionCode": 29,
+      "title": "Otomatik yedek sıklığı",
+      "highlights": [
+        "Otomatik yedeğin ne sıklıkta alınacağını seç: her gün, 3 günde bir, haftada bir, 2 haftada bir veya 30 günde bir.",
+        "Yedekleme bölümünde sıradaki yedeğin günü görünür."
+      ]
+    },
     {
       "version": "3.7.0",
       "versionCode": 28,
