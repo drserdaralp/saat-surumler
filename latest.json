@@ -1,11 +1,22 @@
 {
   "schemaVersion": 1,
-  "version": "4.4.0",
-  "versionCode": 35,
-  "fileName": "saat-4.4.0.apk",
-  "size": 6340237,
-  "sha256": "7c15102b71a1efca89e2110126aab572d5f4bcdeca969afbe399d5ab8cda4e02",
+  "version": "4.5.0",
+  "versionCode": 36,
+  "fileName": "saat-4.5.0.apk",
+  "size": 6341609,
+  "sha256": "e04f90fc48a1665bd6263680a9a6fd548de96ac26e2773374cc3ff180fd57396",
   "releases": [
+    {
+      "version": "4.5.0",
+      "versionCode": 36,
+      "title": "Günlük işler elinin altında",
+      "highlights": [
+        "Yeni ana ekran aracı “Bugünün işleri”: işi uygulamayı açmadan işaretle.",
+        "Saat ekranında bugün kalan işler. İstemezsen Ayarlar, Düzen'den gizle.",
+        "Hatırlatmayı 30 dakika veya 1 saat ertele.",
+        "İşin düzenleme sayfasında hangi günler yaptığını ve en uzun seriyi gör."
+      ]
+    },
     {
       "version": "4.4.0",
       "versionCode": 35,
