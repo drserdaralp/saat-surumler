@@ -1,11 +1,21 @@
 {
   "schemaVersion": 1,
-  "version": "4.5.0",
-  "versionCode": 36,
-  "fileName": "saat-4.5.0.apk",
-  "size": 6341609,
-  "sha256": "e04f90fc48a1665bd6263680a9a6fd548de96ac26e2773374cc3ff180fd57396",
+  "version": "4.6.0",
+  "versionCode": 37,
+  "fileName": "saat-4.6.0.apk",
+  "size": 6341685,
+  "sha256": "4d8b7d4cfc1a7c0ddabbde58101a2e343c7def570137c8fcf93b2b6e9b84550b",
   "releases": [
+    {
+      "version": "4.6.0",
+      "versionCode": 37,
+      "title": "Ajanda",
+      "highlights": [
+        "Takvim'de yeni bölüm Ajanda: haftanın vardiya, izin, özel gün, randevu, günlük iş ve tatilleri gün gün tek listede.",
+        "Özel günler her ay da tekrarlayabilir, örneğin her ayın 15'i.",
+        "Özel gün hatırlatmasının saatini sen seç."
+      ]
+    },
     {
       "version": "4.5.0",
       "versionCode": 36,
