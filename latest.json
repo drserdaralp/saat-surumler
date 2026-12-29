@@ -1,11 +1,30 @@
 {
   "schemaVersion": 1,
-  "version": "4.2.0",
-  "versionCode": 33,
-  "fileName": "saat-4.2.0.apk",
-  "size": 6307273,
-  "sha256": "2840c88a53af61368a5e2da3163c11d181219306306fd129fee866444bc70c97",
+  "version": "4.4.0",
+  "versionCode": 35,
+  "fileName": "saat-4.4.0.apk",
+  "size": 6340237,
+  "sha256": "7c15102b71a1efca89e2110126aab572d5f4bcdeca969afbe399d5ab8cda4e02",
   "releases": [
+    {
+      "version": "4.4.0",
+      "versionCode": 35,
+      "title": "Arama ve yıl özeti",
+      "highlights": [
+        "Ayarlar'daki “Uygulamada ara” ile alarmını, özel gününü, tatilleri ve ayarları adıyla bul.",
+        "Takvim, Yıl bölümünde yıl özeti: iş günleri, mesai, izin, odak süresi ve günlük işler bir arada."
+      ]
+    },
+    {
+      "version": "4.3.0",
+      "versionCode": 34,
+      "title": "Günlük işler ve hatırlatmalar",
+      "highlights": [
+        "Takvim'de yeni bölüm Günlük işler: seçtiğin günlerin işlerini yaptıkça işaretle.",
+        "İş yapılmadıysa seçtiğin saatte bildirim gelir, bildirimden “Yaptım” diyebilirsin.",
+        "Düzenli hatırlatma: örneğin 09:00 ile 21:00 arasında 2 saatte bir su iç."
+      ]
+    },
     {
       "version": "4.2.0",
       "versionCode": 33,
