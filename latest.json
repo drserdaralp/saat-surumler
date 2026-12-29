@@ -1,11 +1,21 @@
 {
   "schemaVersion": 1,
-  "version": "4.1.0",
-  "versionCode": 32,
-  "fileName": "saat-4.1.0.apk",
-  "size": 6304560,
-  "sha256": "c4832ae90601b73eefe757dd8544dd03acd2634cd73bd0654003458ad55ffc04",
+  "version": "4.2.0",
+  "versionCode": 33,
+  "fileName": "saat-4.2.0.apk",
+  "size": 6307273,
+  "sha256": "2840c88a53af61368a5e2da3163c11d181219306306fd129fee866444bc70c97",
   "releases": [
+    {
+      "version": "4.2.0",
+      "versionCode": 33,
+      "title": "Mesai kolaylığı",
+      "highlights": [
+        "Yeni ana ekran aracı Mesai: uygulamayı açmadan “İşe başladım” ve “İşten çıktım” de.",
+        "Çıkışını yazmayı unutursan bildirim gelir. Süresini Mesai defterinden seçer veya kapatırsın.",
+        "İstersen saat ücretini yaz: aylık yaklaşık ücretin fazla mesaiyle birlikte hesaplanır."
+      ]
+    },
     {
       "version": "4.1.0",
       "versionCode": 32,
