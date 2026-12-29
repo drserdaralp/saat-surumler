@@ -1,11 +1,23 @@
 {
   "schemaVersion": 1,
-  "version": "5.0.0",
-  "versionCode": 38,
-  "fileName": "saat-5.0.0.apk",
-  "size": 6358221,
-  "sha256": "381bce54ec80589f8285bacd0b956e71377e0c44d7d004c227606b0dbece556e",
+  "version": "5.1.0",
+  "versionCode": 39,
+  "fileName": "saat-5.1.0.apk",
+  "size": 6361117,
+  "sha256": "1b9608138b1d57a0452aea10a57f62f7fd57737d5c964ef2e93d5904f2df5a74",
   "releases": [
+    {
+      "version": "5.1.0",
+      "versionCode": 39,
+      "title": "Yeni görünümler",
+      "highlights": [
+        "İki yeni saat yüzü: alt alta rakamlar ve halkalı saat.",
+        "İki yeni renk takımı: Okyanus ve Mürdüm.",
+        "Ana ekrandaki saat aracı akrepli de olabilir: Ayarlar, Düzen (Android 12 ve üstü).",
+        "Günlük işlere, hatırlatmalara ve özel günlere kart rengi.",
+        "Büyük yazı kullananlarda saat aracındaki saat artık kırpılmaz."
+      ]
+    },
     {
       "version": "5.0.0",
       "versionCode": 38,
