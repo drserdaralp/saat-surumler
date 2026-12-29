@@ -1,11 +1,42 @@
 {
   "schemaVersion": 1,
-  "version": "3.8.0",
-  "versionCode": 29,
-  "fileName": "saat-3.8.0.apk",
-  "size": 6271500,
-  "sha256": "469f3d67044893c9c1cd477928f3d228b9198f05570496812dfd46c0062538cb",
+  "version": "4.1.0",
+  "versionCode": 32,
+  "fileName": "saat-4.1.0.apk",
+  "size": 6304560,
+  "sha256": "c4832ae90601b73eefe757dd8544dd03acd2634cd73bd0654003458ad55ffc04",
   "releases": [
+    {
+      "version": "4.1.0",
+      "versionCode": 32,
+      "title": "Kendi kartların",
+      "highlights": [
+        "Geri sayımda görmek istediğin birimleri işaretle: yıl, ay, gün, saat, dakika, saniye.",
+        "Her alarma ve geri sayıma ayrı renk ver veya resim ekle.",
+        "Hazır sıralama: ada, saate veya kalan süreye göre tek dokunuşla diz.",
+        "Geri sayıma dokunup adını, gününü ve görünümünü değiştir."
+      ]
+    },
+    {
+      "version": "4.0.0",
+      "versionCode": 31,
+      "title": "Tarihli ve gruplu alarmlar",
+      "highlights": [
+        "Belirli bir güne alarm kur: örneğin 14 Mart, 05:30.",
+        "Alarmlarını gruplara ayır ve bir grubu tek dokunuşla açıp kapat.",
+        "Her alarma kendi erteleme süresini ver."
+      ]
+    },
+    {
+      "version": "3.9.0",
+      "versionCode": 30,
+      "title": "Yedek güvencesi",
+      "highlights": [
+        "Klasörde kaç otomatik yedek kalacağını seç: son 4, 7, 14 veya 30.",
+        "Klasördeki otomatik yedekleri tarihleriyle listele ve birine dokunup geri yükle.",
+        "Otomatik yedek alınamazsa bildirim gelir."
+      ]
+    },
     {
       "version": "3.8.0",
       "versionCode": 29,
